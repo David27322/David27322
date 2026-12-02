@@ -37,10 +37,7 @@ I learn best by building things, experimenting, and occasionally breaking things
 ### Databases, Authentication & Payments
 
 [![Databases](https://skillicons.dev/icons?i=postgres,supabase)](https://skillicons.dev)
-
-### Quantitative Finance & Data
-
-[![Quantitative Finance](https://skillicons.dev/icons?i=py)](https://skillicons.dev)
+[<img src="https://cdn.simpleicons.org/clerk" width="48" height="48" />](https://clerk.com/) [<img src="https://cdn.simpleicons.org/stripe" width="48" height="48" />](https://stripe.com/)
 
 ### Embedded Systems & Robotics
 
@@ -49,6 +46,12 @@ I learn best by building things, experimenting, and occasionally breaking things
 ### DevOps, Deployment & Version Control
 
 [![DevOps](https://skillicons.dev/icons?i=docker,vercel,git,github,npm)](https://skillicons.dev)
+
+### Quantitative Finance & Data
+
+[![Backtrader](https://img.shields.io/badge/Backtrader-1A1A1A?style=flat&logo=python&logoColor=white)](https://www.backtrader.com/) [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)](https://pandas.pydata.org/) [![yfinance](https://img.shields.io/badge/yfinance-3776AB?style=flat&logo=python&logoColor=white)](https://github.com/ranaroussi/yfinance) [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/) [![Dukascopy](https://img.shields.io/badge/Dukascopy-00529B?style=flat)](https://www.dukascopy.com/)
+
+
 
 
 ## Areas of Interest
